@@ -19,15 +19,15 @@ Currently, Ludo can run on the following platforms:
  - Linux 64-bit
  - Linux on Raspberry Pi 32-bit
 
-There is also an Operating System version of Ludo called LudOS. It looks and behaves exactly the same, but can be burnt to a USB drive or an SD card to recreate a video games console experience. You can setup LudOS on a dedicated TV box to enjoy gaming from your couch. You can also boot it off USB on any laptop in a perfectly portable way.
+There is also an Operating System version of Ludo called [LudOS](https://ludo.libretro.com/#ludos). It looks and behaves exactly the same, but can be burnt to a USB drive or an SD card to recreate a video games console experience. You can setup LudOS on a dedicated TV box to enjoy gaming from your couch. You can also boot it off USB on any laptop in a perfectly portable way.
 
 ## Supported Joypads
 
 Ludo can auto configure a number of widespread joypads:
 
- - Sony DualShock 3 and 4
- - Microsoft XBox 360 and XBox One
- - 8BitDO NES30 Pro
+ - Sony DualShock 3 and 4 (Wired)
+ - Microsoft XBox 360 and XBox One (Wired)
+ - 8BitDO NES30 Pro (Wired)
 
 Plugging any of these should work out of the box. You can plug up to two and they will be assigned to Player 1 and Player 2 automatically. Manual configuration is unsupported.
 
