@@ -10,6 +10,8 @@ Separating the frontend from the emulation logic has the following advantages:
 
 From the gamer perspective, Ludo is an universal retro game browser and player. It offers a gaming experience optimized for TV and joypads, but can also be used on a traditional PC with a keyboard.
 
+## Supported platforms
+
 Currently, Ludo can run on the following platforms:
 
  - Windows 64-bit (Tested on Windows 10)
@@ -19,6 +21,8 @@ Currently, Ludo can run on the following platforms:
 
 There is also an Operating System version of Ludo called LudOS. It looks and behaves exactly the same, but can be burnt to a USB drive or an SD card to recreate a video games console experience. You can setup LudOS on a dedicated TV box to enjoy gaming from your couch. You can also boot it off USB on any laptop in a perfectly portable way.
 
+## Supported Joypads
+
 Ludo can auto configure a number of widespread joypads:
 
  - Sony DualShock 3 and 4
@@ -26,6 +30,8 @@ Ludo can auto configure a number of widespread joypads:
  - 8BitDO NES30 Pro
 
 Plugging any of these should work out of the box. You can plug up to two and they will be assigned to Player 1 and Player 2 automatically.
+
+## Emulated consoles
 
 Ludo includes the following libretro cores (emulators):
 
