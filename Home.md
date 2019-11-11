@@ -8,7 +8,7 @@ Separating the frontend from the emulation logic has the following advantages:
  - Gamers can configure emulators all at once
  - The user interface, configuration, and storage are consistent across emulators
 
-From the gamer perspective, Ludo is an universal retro game browser and player. It offers a gaming experience optimized for TV and joypads, but can also be used on a traditional PC with a keyboard.
+From the gamer perspective, Ludo is a universal retro game browser and player. It offers a gaming experience optimized for TV and joypads, but can also be used on a traditional PC with a keyboard.
 
 ## Supported platforms
 
@@ -29,7 +29,7 @@ Ludo can auto configure a number of widespread joypads:
  - Microsoft XBox 360 and XBox One
  - 8BitDO NES30 Pro
 
-Plugging any of these should work out of the box. You can plug up to two and they will be assigned to Player 1 and Player 2 automatically.
+Plugging any of these should work out of the box. You can plug up to two and they will be assigned to Player 1 and Player 2 automatically. Manual configuration is unsupported.
 
 ## Emulated consoles
 
@@ -41,3 +41,26 @@ Ludo can run games from these consoles:
 
 Atari 5200, Atari 7800, Atari Jaguar, Atari Lynx, GCE Vectrex, MSX, MSX2, Various Arcade Games, Game Boy, Sega SG-1000, Sega Game Gear, Sega Master System, Sega Genesis / Mega Drive, Sega 32X, Sega CD, Sega Saturn, Nintendo NES, Super Nintendo / Super Famicom, Nintendo Virtual Boy, Nintendo Game Boy, Nintendo Game Boy Advance, NEC PC Engine, NEC PC Engine CD, NEC PC-98, NEC PC-FX, Sharp X68000, Sony PlayStation, 3DO
 
+## Features
+
+Ludo's User Interface has the following functionalities:
+
+ - Joypad driven: everything can be done through the joypad instead of the mouse
+ - TV optimized: looks nice on a wide screen
+ - Joypads auto configuration when plugged
+ - Automatic configuration of literally everything
+ - Game collection scanner for generating playlists with thumbnails
+ - Video filters through simple shaders
+ - Taking game screenshots
+ - Saving/Loading game state anytime, organized by date with screenshots
+ - Emulator specific settings
+ - Soft-patching .ips and .ups
+
+The OS version of Ludo, LudOS, adds these OS centric functionalities:
+
+ - Flash-able using Etcher
+ - Auto expanded filesystem on first boot
+ - Connecting to Wi-Fi networks, with a virtual keyboard
+ - Robust monolithic updates for the OS
+ - Adding games through Windows Share protocol or SSH
+ - Controlling services like SSH, Samba, Bluetooth
