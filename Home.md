@@ -64,3 +64,13 @@ The OS version of Ludo, LudOS, adds these OS centric functionalities:
  - Robust monolithic updates for the OS
  - Adding games through Windows Share protocol or SSH
  - Controlling services like SSH, Samba, Bluetooth
+
+## Support
+
+While the goal of Ludo is to stay small enough to be very stable, core functionalities are still under development  and not everything is working as expected. You can consider Ludo as a bêta stage while LudOS is still in alpha stage.
+
+During this development phase, the focus is on bug fixing. We don't often accept feature requests.
+
+Bugs can be reported here: https://github.com/libretro/ludo/issues
+
+And you can join our Discord channel to talk: https://discord.gg/YXYSEQD
