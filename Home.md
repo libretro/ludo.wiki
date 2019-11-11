@@ -10,6 +10,14 @@ Separating the frontend from the emulation logic has the following advantages:
 
 From the gamer perspective, Ludo is a universal retro game browser and player. It offers a gaming experience optimized for TV and joypads, but can also be used on a traditional PC with a keyboard.
 
+## Goals
+
+Stability, Intuitiveness, Ease of use, Minimalism, Moderate portability, Correctness
+
+## Non goals
+
+Feature completeness, High performance, Extreme portability, Customizability
+
 ## Supported platforms
 
 Currently, Ludo can run on the following platforms:
