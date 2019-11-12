@@ -20,7 +20,7 @@ Building Ludo from source is for developers and contributors.
 ## Mac OS X
 
  - Setup XCode
- - `brew install go`
- - `brew install openal-soft`
+ - Setup [Homebrew](https://brew.sh/)
+ - `brew install go openal-soft`
  - `git clone https://github.com/libretro/ludo.git`
  - `go build`
