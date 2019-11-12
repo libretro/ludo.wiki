@@ -3,8 +3,9 @@ Building Ludo from source is for developers and contributors.
 ## Linux
 
  - `sudo apt install git go libopenal-dev xorg-dev`
- - `git clone https://github.com/libretro/ludo.git`
+ - `git clone --recursive https://github.com/libretro/ludo.git`
  - `go build`
+ - `./ludo`
 
 ## Windows
 
@@ -14,13 +15,15 @@ Building Ludo from source is for developers and contributors.
  - Download http://static.kivutar.me/openal-soft-1.19.0-bin.zip and extract it for example in C:
  - `export CGO_CFLAGS="-I/c/openal-soft-1.19.0-bin/include/"`
  - `export CGO_LDFLAGS="-L/c/openal-soft-1.19.0-bin/build/Release/"`
- - `git clone https://github.com/libretro/ludo.git`
+ - `git clone --recursive https://github.com/libretro/ludo.git`
  - `go build`
+ - `./ludo`
 
 ## Mac OS X
 
  - Setup XCode
  - Setup [Homebrew](https://brew.sh/)
  - `brew install go openal-soft`
- - `git clone https://github.com/libretro/ludo.git`
+ - `git clone --recursive https://github.com/libretro/ludo.git`
  - `go build`
+ - `./ludo`
