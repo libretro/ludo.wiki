@@ -73,6 +73,12 @@ The OS version of Ludo, LudOS, adds these OS centric functionalities:
  - Adding games through Windows Share protocol or SSH
  - Controlling services like SSH, Samba, Bluetooth
 
+## Keyboard Bindings
+
+ - `P`: trigger the menu
+ - `X`: OK
+ - `Z`: Cancel
+
 ## Support
 
 While the goal of Ludo is to stay small enough to be very stable, core functionalities are still under development  and not everything is working as expected. You can consider Ludo as a bêta stage while LudOS is still in alpha stage.
