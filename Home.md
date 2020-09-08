@@ -79,6 +79,15 @@ The OS version of Ludo, LudOS, adds these OS centric functionalities:
  - `X`: OK
  - `Z`: Cancel
 
+## Launching games
+
+Games can be either: 
+
+ - launched manually by loading a Core then a ROM
+ - scanned and launched via a Playlist (This only works for No-Intro and Redump ROMs)
+
+BIOS files go into the `system` directory. Directories can be configured via the settings UI.
+
 ## Support
 
 While the goal of Ludo is to stay small enough to be very stable, core functionalities are still under development  and not everything is working as expected. You can consider Ludo as a bêta stage while LudOS is still in alpha stage.
