@@ -78,6 +78,13 @@ The OS version of Ludo, LudOS, adds these OS centric functionalities:
  - `P`: trigger the menu
  - `X`: OK
  - `Z`: Cancel
+ - `Esc`: Quit
+
+## Joypad Bindings
+
+ - `Guide` or `L3+R3`: trigger the menu
+ - `East Button`: OK
+ - `South Button`: Cancel
 
 ## Launching games
 
