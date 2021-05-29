@@ -34,6 +34,7 @@ There is also an Operating System version of Ludo called [LudOS](https://ludo.li
 Ludo can auto configure a number of widespread joypads:
 
  - Sony DualShock 3 and 4 (Wired)
+ - Sony DualShock 4 (Wireless)
  - Microsoft XBox 360 and XBox One (Wired)
  - 8BitDO NES30 Pro (Wired)
 
@@ -43,11 +44,11 @@ Plugging any of these should work out of the box. You can plug up to two and the
 
 Ludo includes the following libretro cores (emulators):
 
-bluemsx fbneo fceumm gambatte genesis_plus_gx handy mednafen_ngp mednafen_pce_fast mednafen_psx mednafen_saturn mednafen_supergrafx mednafen_vb mednafen_wswan mgba np2kai o2em pcsx_rearmed picodrive pokemini prosystem snes9x stella vecx virtualjaguar
+atari800 bluemsx duckstation fbneo fceumm gambatte genesis_plus_gx handy lutro mednafen_ngp mednafen_pce_fast mednafen_pcfx mednafen_psx mednafen_saturn mednafen_supergrafx mednafen_vb mednafen_wswan melonds mgba np2kai o2em pcsx_rearmed picodrive pokemini prosystem snes9x stella2014 vecx virtualjaguar
 
 Ludo can run games from these consoles:
 
-Atari 5200, Atari 7800, Atari Jaguar, Atari Lynx, GCE Vectrex, MSX, MSX2, Various Arcade Games, Game Boy, Sega SG-1000, Sega Game Gear, Sega Master System, Sega Genesis / Mega Drive, Sega 32X, Sega CD, Sega Saturn, Nintendo NES, Super Nintendo / Super Famicom, Nintendo Virtual Boy, Nintendo Game Boy, Nintendo Game Boy Advance, NEC PC Engine, NEC PC Engine CD, NEC PC-98, NEC PC-FX, Sharp X68000, Sony PlayStation, 3DO
+Atari 2600, Atari 5200, Atari 7800, Atari Jaguar, Atari Lynx, GCE Vectrex, MSX, MSX2, Various Arcade Games, Game Boy / Color, Sega SG-1000, Sega Game Gear, Sega Master System, Sega Genesis / Mega Drive, Sega 32X, Sega CD, Sega Saturn, Nintendo NES, Super Nintendo / Super Famicom, Nintendo Virtual Boy, Nintendo Game Boy, Nintendo Game Boy Advance, NEC PC Engine, NEC PC Engine CD, NEC PC-98, NEC PC-FX, Sharp X68000, Sony PlayStation, 3DO
 
 ## Features
 
@@ -91,9 +92,17 @@ The OS version of Ludo, LudOS, adds these OS centric functionalities:
 Games can be either: 
 
  - launched manually by loading a Core then a ROM
- - scanned and launched via a Playlist (This only works for No-Intro and Redump ROMs)
+ - scanned and launched via a Playlist
+
+If you want your ROMs to be scanned properly, we recommend:
+
+ - No-Intro ROM sets for cartridge games, you can keep the ROMs zipped
+ - Redump sets for CD games, in bin+cue format
+ - FBNeo sets for arcade games
 
 BIOS files go into the `system` directory. Directories can be configured via the settings UI.
+
+If you are using LudOS, the SSH credentials are `root:ludos`
 
 ## Support
 
